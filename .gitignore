@@ -1,0 +1,5 @@
+*.exe
+*.bin
+*.enc
+decrypted.txt
+__pycache__/

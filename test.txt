@@ -1,0 +1,1 @@
+Bu çok gizli bir metindir. XOR şifrelemesi ile korunacaktır! 12345!
